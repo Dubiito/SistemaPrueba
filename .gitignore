@@ -1,0 +1,80 @@
+# ===========================================
+# Git Ignore - Archivos a excluir del repositorio
+# ===========================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Entornos virtuales ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- IDEs ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# --- Logs ---
+*.log
+logs/
+logfiles/
+
+# --- Bases de datos locales ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Archivos temporales ---
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# --- Archivos de sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Datos sensibles ---
+*.pem
+*.key
+secrets/
+
+# --- Archivos de datos ---
+*.csv
+*.xlsx
+*.json
+!package.json
+!tsconfig.json
+
+# --- Archivos específicos del proyecto ---
+workingproxys.json
+registro_tiempos_escaneo.csv
+busquedas.db
+busquedas_civil.db
+documentos.db
